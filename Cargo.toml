@@ -1,0 +1,19 @@
+[package]
+name = "asset-generator"
+version = "0.1.0"
+edition = "2024"
+description = "Generate multi-resolution visual assets (tiles, icons, splash screens) from a single source PNG. Library + CLI."
+license = "MIT"
+
+[lib]
+name = "asset_generator"
+path = "src/lib.rs"
+
+[[bin]]
+name = "asset-gen"
+path = "src/main.rs"
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+clap = { version = "4", features = ["derive"] }
+thiserror = "2"
